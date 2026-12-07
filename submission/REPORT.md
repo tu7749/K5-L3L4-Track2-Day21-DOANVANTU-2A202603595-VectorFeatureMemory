@@ -124,6 +124,3 @@ Lượt chính thức duy nhất của `hv2A202603595` dùng `qd-int8` build m�
 
 **Giới hạn.** PaySim là mô phỏng, Cohere đại diện độ khó, closed loop có thể đánh giá thấp p99 và tập 100K vừa RAM. Cần replay nhịp đến độc lập và kiểm chứng ở quy mô thực.
 
-## Ghi chú dùng AI
-
-Codex đọc hướng dẫn, chuẩn bị môi trường, chạy công cụ lab, tổng hợp số đo và soạn báo cáo. Đối chiếu số đọc với CSV/JSON do lab sinh, cấu hình với leaderboard bằng labkit, và điều khoản memo với văn bản dẫn nguồn. Phân bổ ngân sách, dự trù replica, phân loại trong tình huống giả định và mục tiêu rollback do Codex đề xuất để người đọc rà soát.
